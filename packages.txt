@@ -1,0 +1,18 @@
+Postman ---> Browser sirf get ki requests handle karta hy , baqi sab requests ky liy potman use hoga
+Postman ---> Tool to make API and use it
+Postman ---> Download it form website
+
+Thunder client ---> Extension for api testing
+
+Nodemon  ---> Packages use to see live changes rather than running command again and again
+npm i nodemon  ---> command to install the package
+
+Two ways to install/download nodemon :
+1.Globally  ---> install in pc 
+2.Install in every project and it also have two methods
+Method 1:                                             Method 2:
+* npm init                                            * npm init -y (this command will create package.json file and when we install nodemon all the node modules ill be created)
+* press enter                                         * npm i nodemon (install nodemon)
+* have options that if we want to change anything     * nodemon index.js (to run file or (npm run start) command if we set this in scripts of package.json file )
+
+In package.json we set script stsrt to run nodemon with the file name we want to run and if we want only node we can write that node filename

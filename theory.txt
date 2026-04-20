@@ -1,0 +1,55 @@
+Server --> a machine that response on a request
+Server --> ka base API / URL link frontend sy connect hota hy 
+Server --> is a piece of code that is host on the internet
+
+HTTP (Hypertext Transfer Protocol) is the foundational application-layer protocol for data communication 
+on the World Wide Web, designed to transfer hypertext documents like HTML between web browsers (clients) and servers. It uses a stateless, request-response model where clients send requests 
+for resources, and servers return the content, often using methods like GET and POST.
+
+HTTP (Hypertext Transfer Protocol) is a core Internet protocol that defines how data is exchanged between clients and servers on the web.
+Enables communication between web browsers and web servers.
+Forms the foundation of data transfer on the World Wide Web.
+Defines rules for requesting and delivering data between systems.
+
+HTTP response status codes indicate whether a specific HTTP request has been successfully completed. Responses are grouped in five classes:
+Informational responses (100 – 199)
+Successful responses (200 – 299)
+Redirection messages (300 – 399)
+Client error responses (400 – 499)
+Server error responses (500 – 599)
+
+HTTP status code :
+200 ---> Ok
+201 ---> Create
+400 ---> Bad request
+401 ---> Unauthorized
+404 ---> Not found
+
+HTTP methods :
+get ---> means lena yani google par kuch search ya click kia ye get request hy , means jab data lo
+post ---> means jab user data dy e.g: daraz mein shop mein add kia ya insta par post ki ya comment ya like means jab new data add karo means frontend sy data add karna ya frontend sy data backend mein ana
+put ---> update data completly , jab overall data update / replace karna ho
+delete ---> data delete karna
+patch ---> specific data update karna like update dp ya username
+head ---> jab http sy request send hoti hy to head mein extra Information ya meta data(data ka data) jata hy means agar form fill kia to head mein input type jy gi ky text hy ya json ya image 
+
+GET (Read): Requests data from a specified resource. It should only retrieve data and have no other effect.
+POST (Create): Submits data to be processed to a specified resource, often resulting in a new record creation.
+PUT (Replace): Replaces all current representations of the target resource with the request payload.
+PATCH (Update): Applies partial modifications to a resource.
+DELETE (Delete): Deletes the specified resource. 
+
+Restful API / Custom API ---> ye stateless hoti hein yani state change hoti hy or response ata hy , state variable mein store nahi hoti eg : agar website mein shoe search kia wo ay ga or phir sandal to sandal ai gi yani state change hoti rehti hy
+A RESTful API (Representational State Transfer) is an architectural style for building web services that allow different software systems to communicate over HTTP. A Custom API refers to an interface specifically tailored to meet unique business requirements, often built using RESTful principles or other protocols
+Uniform Interface: Simplifies the architecture by using standard HTTP methods (GET, POST, PUT, DELETE) and resource identifiers (URIs).
+Statelessness: The server does not store any client context between requests. Each request must contain all the information needed to be processed.
+
+Port ---> specific code of number for local web developement servers eg : localhost/5173 yaha 5173 port number hy or har project ka port number alag hota hy taky proects ki identification h
+Port numbers in websites are virtual endpoints (0–65535) that direct network traffic to specific services on a server. Standard HTTP traffic uses port 80, while secure 
+HTTPS traffic uses port 443. These ports are generally hidden in browsers, but custom ports (e.g., :8080) can be specified in URLs. 
+
+Express ---> is frramework of node js , fast in working , unopinionated yani is ky bary mein koi bhi opinion rakho
+Express.js is a fast, minimalist, and unopinionated web application framework for Node.js. It acts as a layer on top of Node.js, simplifying the process of managing servers, routes, and HTTP requests to build web applications and APIs. 
+
+Topics :
+Server , HTTP , Custom API , Port , Postman , Nodemon , Express , Get request 
